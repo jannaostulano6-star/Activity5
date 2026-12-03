@@ -35,5 +35,5 @@ const styles = StyleSheet.create({
   container: { flex: 1, alignItems: "center", justifyContent: "center", padding: 20 },
   title: { fontSize: 24, fontWeight: "bold", marginBottom: 10 },
   input: { borderWidth: 1, width: "80%", padding: 8, marginVertical: 10, borderRadius: 4 },
-  saving: { marginTop: 10, color: "orange" },
+  saving: { marginTop:30, color: "orange" },
 });
