@@ -12,7 +12,7 @@ export default function SettingsTab() {
   };
 
   return (
-    <View style={[styles.container, { backgroundColor: isDark ? "#222" : "#fff" }]}>
+    <View style={[styles.container, { backgroundColor: Magenta ? "#222" : "#fff" }]}>
       <Text style={[styles.title, { color: isDark ? "#fff" : "#000" }]}>Settings</Text>
       <Text style={{ color: isDark ? "#ccc" : "#333", marginBottom: 10 }}>
         Theme: {theme}
